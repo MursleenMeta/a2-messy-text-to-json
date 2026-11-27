@@ -91,6 +91,4 @@ Schema validation verifies the output structure, not the factual accuracy of eve
 
 Separate automatic HTTP retries are not implemented.
 
-## AI Assistance
 
-AI assistance was used for understanding the assignment, developing the implementation and learning Python concepts. The code should be reviewed and understood before submission.
