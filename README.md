@@ -25,15 +25,6 @@ This project was developed for Week 2 of the IEC Agentic AI Developer program.
 - Pydantic
 - python-dotenv
 
-## Installation
-
-1. Clone the repository.
-2. Open the project directory.
-3. Install dependencies using `uv sync`.
-4. Copy `.env.example` to `.env`.
-5. Add your Gemini API key to `.env`.
-6. Set `GEMINI_MODEL` to an available Gemini model that supports structured output.
-
 ## Usage
 
 Run the following command:
